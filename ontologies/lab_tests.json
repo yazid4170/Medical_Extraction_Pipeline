@@ -1,0 +1,27 @@
+[
+  {
+    "canonical_name": "Anti-Mullerian Hormone",
+    "code": "LOINC:38476-8",
+    "aliases": ["AMH", "Anti Mullerian Hormone", "AMH Level"]
+  },
+  {
+    "canonical_name": "Follicle Stimulating Hormone",
+    "code": "LOINC:15067-2",
+    "aliases": ["FSH", "Serum FSH"]
+  },
+  {
+    "canonical_name": "Luteinizing Hormone",
+    "code": "LOINC:10501-5",
+    "aliases": ["LH", "Serum LH"]
+  },
+  {
+    "canonical_name": "Estradiol",
+    "code": "LOINC:2243-4",
+    "aliases": ["E2", "Estradiol (E2)"]
+  },
+  {
+    "canonical_name": "Progesterone",
+    "code": "LOINC:16667-7",
+    "aliases": ["Serum Progesterone"]
+  }
+]

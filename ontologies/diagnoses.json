@@ -1,0 +1,22 @@
+[
+  {
+    "canonical_name": "Polycystic Ovary Syndrome",
+    "code": "SNOMEDCT:69878008",
+    "aliases": ["PCOS", "Polycystic Ovarian Syndrome"]
+  },
+  {
+    "canonical_name": "Hypothyroidism",
+    "code": "SNOMEDCT:40930008",
+    "aliases": ["Hypothyroid", "Primary Hypothyroidism"]
+  },
+  {
+    "canonical_name": "Type 2 Diabetes Mellitus",
+    "code": "SNOMEDCT:44054006",
+    "aliases": ["Diabetes", "T2DM"]
+  },
+  {
+    "canonical_name": "Anemia",
+    "code": "SNOMEDCT:271327008",
+    "aliases": ["Anaemia"]
+  }
+]

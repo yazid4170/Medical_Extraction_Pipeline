@@ -1,0 +1,17 @@
+[
+  {
+    "canonical_name": "Letrozole",
+    "code": "RxNorm:617314",
+    "aliases": ["Femara", "Letoval"]
+  },
+  {
+    "canonical_name": "Metformin",
+    "code": "RxNorm:860975",
+    "aliases": ["Metformin Hydrochloride", "Glycomet"]
+  },
+  {
+    "canonical_name": "Levothyroxine",
+    "code": "RxNorm:966125",
+    "aliases": ["Thyroxine", "Eltroxin"]
+  }
+]

@@ -1,0 +1,11 @@
+# Local artifacts and heavyweight assets
+artifacts/
+models/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+docs/
+report/
+*.exe
+*.obj
